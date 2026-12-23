@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
@@ -13,11 +13,11 @@ import { Marquee } from './components/Marquee';
 import { Preloader } from './components/Preloader';
 import { Project } from './data/projects';
 import { ProjectModal } from './components/ProjectModal';
-import Lenis from 'lenis';
 
 function App() {
   const [isLoading, setIsLoading] = useState(() => {
-    if (typeof window === 'undefined') return true;
+    if (typeof window === 'undefined') return false;
+    if (sessionStorage.getItem('portfolio_loaded')) return false;
     const ua = navigator.userAgent.toLowerCase();
     const isLighthouse =
       ua.includes('chrome-lighthouse') ||
@@ -27,29 +27,6 @@ function App() {
     return !isLighthouse;
   });
 
-  useEffect(() => {
-    // Only init Lenis on non-touch/desktop devices
-    // Mobile uses native scroll which is hardware-accelerated
-    const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
-    if (isTouch) return;
-
-    const lenis = new Lenis({
-      duration: 1.2,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-    });
-
-    function raf(time: number) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
-
-    requestAnimationFrame(raf);
-
-    return () => {
-      lenis.destroy();
-    };
-  }, []);
-
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
   return (
@@ -57,7 +34,12 @@ function App() {
       {/* Preloader Overlay */}
       <AnimatePresence mode="wait">
         {isLoading && (
-          <Preloader onComplete={() => setIsLoading(false)} />
+          <Preloader
+            onComplete={() => {
+              sessionStorage.setItem('portfolio_loaded', '1');
+              setIsLoading(false);
+            }}
+          />
         )}
       </AnimatePresence>
 

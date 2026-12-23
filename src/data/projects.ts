@@ -12,47 +12,87 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: "whatsapp-bot",
+    id: "amanah-dashboard",
     number: "01",
-    title: "WhatsApp Moderation Bot",
-    category: "AI Automation",
-    description: "AI-powered WhatsApp moderation system that detects toxic messages, gives progressive warnings, stores violation data, shows leaderboard rankings, and supports auto-kick after repeated violations.",
-    tech: ["n8n", "WAHA", "Gemini", "MySQL", "WhatsApp API"],
-    link: "https://github.com/xevorine/chatbot_whatsapp",
-    challenge: "Handling real-time messages at scale while accurately identifying abusive language without generating high API latency or false positives.",
-    solution: "Built a reactive pipeline using n8n and WAHA. Integrated Gemini API with strict context-aware guidelines for hate speech detection and logged infraction counters in MySQL for automated warning thresholds."
+    title: "AMANAH — Audit Management System",
+    category: "Enterprise Full-Stack (BSI Pusat)",
+    description:
+      "Integrated internal audit, quality assurance, and anti-fraud investigation system built during MagangHub at Bank Syariah Indonesia (SKAI). Covers annual planning (AAP), field workpapers (KKA), findings (CAT/KKPT), LHA exports, follow-up (DMTL), and 5-phase investigation (IVA).",
+    tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "MySQL 8"],
+    link: "https://github.com/xevorine",
+    challenge:
+      "Managing complex multi-stage audit workflows with strict banking governance, 23 distinct user roles, and full auditability across 85 API route handlers.",
+    solution:
+      "Built a full-stack Next.js App Router architecture backed by MySQL 8 connection pooling, HMAC session authentication, granular 23-role RBAC guards, automated audit_trail_log tracking, and an integrated AI Copilot."
   },
   {
-    id: "website-chatbot",
+    id: "skai-sertifikasi",
     number: "02",
-    title: "Website Chatbot",
-    category: "AI / Web Application",
-    description: "A web-based chatbot system integrated into websites to handle customer queries, automate responses, and improve user engagement through smart conversational flows.",
-    tech: ["HTML", "CSS", "JavaScript", "Chatbot API"],
-    link: "https://github.com/xevorine/website-chatbot",
-    challenge: "Designing an adaptive chatbot UI that looks consistent across different website layouts while loading fast and handling offline modes.",
-    solution: "Crafted a clean Vanilla JS web component with light DOM isolation. Utilized localStorage to cache conversation histories and integrated a lightweight web socket connection for real-time answers."
+    title: "SKAI Certification & Manning Monitor",
+    category: "Enterprise Analytics (BSI Pusat)",
+    description:
+      "Unified compliance and workforce manning dashboard for Internal Audit (SKAI) at Bank Syariah Indonesia. Tracks mandatory banking certifications (MR, CBIA, ISO, international) and analyzes vacancy gaps across 5 audit groups (WCA, RDA, ITA, IVA, QMA).",
+    tech: ["Next.js 16", "TypeScript", "Drizzle ORM", "Better Auth", "MySQL 8", "Recharts"],
+    link: "https://github.com/xevorine",
+    challenge:
+      "Accurately separating mandatory vs. non-mandatory certification cohorts (94 of 98 employees) while providing real-time expiry alerts and manning gap analytics.",
+    solution:
+      "Implemented Drizzle ORM schemas with Better Auth RBAC and automated activity logging, paired with interactive Recharts visualizations and automated compliance status rules."
   },
   {
-    id: "hate-speech-detection",
+    id: "srawuna-ticketing",
     number: "03",
-    title: "ID Multi-Label Hate Speech & Abusive Detection",
-    category: "Machine Learning / NLP",
-    description: "Machine learning model to detect and classify Indonesian hate speech and abusive language on social media into multiple labels, using advanced NLP preprocessing and model training.",
-    tech: ["Python", "Scikit-Learn", "NLP", "Machine Learning"],
-    link: "https://github.com/xevorine/id-multi-label-hate-speech-and-abusive-language-detection",
-    challenge: "Dealing with highly informal, slang, and misspelled Indonesian social media text containing multiple overlapping abusive labels (e.g. offensive, hate speech, individual vs group targeting).",
-    solution: "Engineered custom tokenization and TF-IDF weighting pipelines. Compared multiple algorithms (Naive Bayes, SVM, Random Forest) and trained multi-label classifiers using Scikit-Learn to accurately separate sentiment categories."
+    title: "Srawuna — Event Ticketing Platform",
+    category: "Full-Stack Web / Laravel + Vue",
+    description:
+      "Modular monolith event management and ticketing platform supporting global roles, contextual event staff, Midtrans Snap payments, hashed QR tickets, real-time check-in, and financial reporting exports.",
+    tech: ["Laravel", "Vue 3", "TypeScript", "Inertia.js", "PostgreSQL", "Laravel Reverb"],
+    link: "https://github.com/xevorine/Srawuna-Event-Ticketing",
+    challenge:
+      "Preventing ticket overselling, duplicate check-ins, and duplicate webhook processing during concurrent checkout and payment callbacks.",
+    solution:
+      "Engineered 15-minute stock reservations with database row locking and unique constraints, idempotent Midtrans webhook verification, real-time check-in via Laravel Reverb, and 93 automated tests (273 assertions)."
   },
   {
-    id: "tournament-manager",
+    id: "color-of-anima",
     number: "04",
-    title: "Tournament Manager Database",
-    category: "Database Design",
-    description: "Relational database and backend design for a tournament management system handling player registration, team brackets, match scheduling, and leaderboard progression.",
-    tech: ["SQL", "MySQL", "ERD", "Database Design"],
-    link: "https://github.com/Xerillia/tournament-manager",
-    challenge: "Modeling complex recursive relational schemas for multi-stage tournament brackets (single/double elimination, round robin) while maintaining referential integrity during bulk updates.",
-    solution: "Designed a clean, normalized database structure with strict indexes. Wrote detailed stored procedures and triggers to automatically compute bracket wins, advance players, and update global leaderboards dynamically."
+    title: "The Color of Anima — Game Backend & Dashboard",
+    category: "Backend .NET & Game Analytics",
+    description:
+      "Backend scoring engine and psychometric analytics dashboard for the Unity RPG 'The Color of Anima: Village Ekatva' (Cat & Coffee Studio), mapping gameplay telemetry to Big Five (O-C-E-A-N) personality profiles.",
+    tech: ["ASP.NET Core (.NET 10)", "PostgreSQL", "Redis", "React", "TypeScript", "Vite"],
+    link: "https://github.com/xevorine/dashboard-game-the-color-of-anima",
+    challenge:
+      "Handling high-frequency RPG telemetry and psychometric question banks while keeping player saves and analytics dashboards responsive.",
+    solution:
+      "Built an ASP.NET Core (.NET 10) API with EF Core, PostgreSQL, and Redis caching for cloud saves and scoring, paired with a React + TypeScript + Recharts admin dashboard."
+  },
+  {
+    id: "analisis-saham",
+    number: "05",
+    title: "StockWABot — AI Stock & Portfolio Assistant",
+    category: "AI Automation / Python",
+    description:
+      "WhatsApp-integrated Indonesian stock (IDX) assistant that extracts tickers from natural chat, fetches market data and news, generates candlestick charts, and tracks portfolio trades and price alerts.",
+    tech: ["Python", "FastAPI", "Google Gemini", "yfinance", "mplfinance", "APScheduler"],
+    link: "https://github.com/xevorine",
+    challenge:
+      "Providing contextual, multi-turn stock analysis and portfolio calculations directly inside WhatsApp without losing conversation history.",
+    solution:
+      "Combined FastAPI with dual-layer conversation memory, automated candlestick chart rendering via mplfinance, Gemini-powered news impact analysis, and scheduled price alert monitoring."
+  },
+  {
+    id: "whatsapp-bot",
+    number: "06",
+    title: "WhatsApp AI Moderation Bot",
+    category: "AI Automation / Thesis",
+    description:
+      "AI-powered WhatsApp group moderation system that detects Indonesian toxic and slang messages using a hybrid database + Gemini filter, issues 3-tier progressive warnings, and auto-kicks repeat offenders.",
+    tech: ["n8n", "WAHA", "Google Gemini", "MySQL", "Docker"],
+    link: "https://github.com/xevorine/chatbot_whatsapp",
+    challenge:
+      "Handling real-time group messages while accurately identifying Indonesian slang and abusive context without high latency or false positives.",
+    solution:
+      "Built a containerized n8n + WAHA pipeline backed by MySQL infraction history and Google Gemini classification, achieving 100% label accuracy across a 30-message test set (4.39s average response)."
   }
 ];

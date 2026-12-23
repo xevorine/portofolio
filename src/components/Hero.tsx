@@ -4,13 +4,13 @@ import { Magnetic } from './Magnetic';
 import { Project, projects } from '../data/projects';
 
 const WORDS = [
-  { text: 'WhatsApp Bot', x: '12%', y: '15%', delay: 0.1, duration: 5.5, colorClass: 'border-accent-fresh/30 text-accent-fresh bg-elevated-panel cursor-pointer hover:border-accent-fresh/70', projectId: 'whatsapp-bot' },
-  { text: 'Web Chatbot', x: '48%', y: '22%', delay: 0.3, duration: 6.2, colorClass: 'border-border-warm bg-soft-panel text-text-secondary cursor-pointer hover:border-accent-main/50', projectId: 'website-chatbot' },
-  { text: 'Hate Speech NLP', x: '15%', y: '45%', delay: 0.5, duration: 5.8, colorClass: 'border-accent-cool/30 text-accent-cool bg-elevated-panel cursor-pointer hover:border-accent-cool/70', projectId: 'hate-speech-detection' },
-  { text: 'Tournament DB', x: '52%', y: '50%', delay: 0.2, duration: 6.8, colorClass: 'border-border-warm bg-soft-panel text-text-secondary cursor-pointer hover:border-accent-main/50', projectId: 'tournament-manager' },
-  { text: 'MySQL', x: '72%', y: '75%', delay: 0.4, duration: 6.5, colorClass: 'border-border-warm bg-soft-panel text-text-secondary cursor-grab active:cursor-grabbing' },
-  { text: 'n8n', x: '75%', y: '38%', delay: 0.7, duration: 5.9, colorClass: 'border-accent-main/30 text-accent-main bg-elevated-panel cursor-grab active:cursor-grabbing', projectId: 'whatsapp-bot' }, // n8n relates to whatsapp bot too
-  { text: 'Gemini', x: '45%', y: '70%', delay: 0.8, duration: 6.4, colorClass: 'border-border-warm bg-soft-panel text-text-secondary cursor-grab active:cursor-grabbing' },
+  { text: 'AMANAH BSI', x: '12%', y: '15%', delay: 0.1, duration: 5.5, colorClass: 'border-accent-fresh/30 text-accent-fresh bg-elevated-panel cursor-pointer hover:border-accent-fresh/70', projectId: 'amanah-dashboard' },
+  { text: 'SKAI Monitor', x: '48%', y: '22%', delay: 0.3, duration: 6.2, colorClass: 'border-border-warm bg-soft-panel text-text-secondary cursor-pointer hover:border-accent-main/50', projectId: 'skai-sertifikasi' },
+  { text: 'Srawuna', x: '15%', y: '45%', delay: 0.5, duration: 5.8, colorClass: 'border-accent-cool/30 text-accent-cool bg-elevated-panel cursor-pointer hover:border-accent-cool/70', projectId: 'srawuna-ticketing' },
+  { text: 'Color of Anima', x: '52%', y: '50%', delay: 0.2, duration: 6.8, colorClass: 'border-border-warm bg-soft-panel text-text-secondary cursor-pointer hover:border-accent-main/50', projectId: 'color-of-anima' },
+  { text: 'TypeScript', x: '72%', y: '75%', delay: 0.4, duration: 6.5, colorClass: 'border-border-warm bg-soft-panel text-text-secondary cursor-grab active:cursor-grabbing' },
+  { text: 'WhatsApp Bot', x: '75%', y: '38%', delay: 0.7, duration: 5.9, colorClass: 'border-accent-main/30 text-accent-main bg-elevated-panel cursor-pointer hover:border-accent-main/70', projectId: 'whatsapp-bot' },
+  { text: 'Next.js', x: '45%', y: '70%', delay: 0.8, duration: 6.4, colorClass: 'border-border-warm bg-soft-panel text-text-secondary cursor-grab active:cursor-grabbing' },
 ];
 
 const titleWords = ['Building', 'practical', 'systems', 'with'];

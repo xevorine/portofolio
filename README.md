@@ -2,7 +2,7 @@
 
 A premium, modern, dark-minimalist web portfolio built with React, Vite, Tailwind CSS v4, and Framer Motion. 
 
-Live Website: [https://xevorine.github.io/porfotolio/](https://xevorine.github.io/porfotolio/)
+Live Website: [https://xevorine.github.io/portofolio/](https://xevorine.github.io/portofolio/)
 
 ---
 
@@ -36,8 +36,8 @@ Live Website: [https://xevorine.github.io/porfotolio/](https://xevorine.github.i
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/xevorine/porfotolio.git
-cd porfotolio
+git clone https://github.com/xevorine/portofolio.git
+cd portofolio
 npm install
 ```
 

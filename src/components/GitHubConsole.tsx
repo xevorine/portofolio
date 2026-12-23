@@ -3,11 +3,11 @@ import { Terminal, Mail, Github, Linkedin, Globe, ExternalLink } from 'lucide-re
 import { AnimatedSection } from './AnimatedSection';
 
 const roles = [
-  "Informatics Student",
-  "Web Developer",
-  "AI Automation Explorer",
-  "Database Design Enthusiast",
-  "Machine Learning Learner"
+  "Informatics Graduate",
+  "Full-Stack Web Developer",
+  "Backend Engineer",
+  "AI Automation Builder",
+  "Database Systems Designer"
 ];
 
 const asciiArt = `
@@ -49,8 +49,8 @@ export const GitHubConsole: React.FC = () => {
   }, [currentText, isDeleting, currentRoleIndex]);
 
   const skills = [
-    "Laravel", "PHP", "MySQL", "n8n", "WAHA", "Gemini", 
-    "Python", "TensorFlow", "CNN", "SQL", "Tailwind CSS"
+    "TypeScript", "Next.js", "React", "Vue 3", "Laravel", "PHP",
+    "MySQL", "PostgreSQL", "Tailwind CSS", "Docker", "n8n", "Gemini"
   ];
 
   const socialLinks = [

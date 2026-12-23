@@ -33,14 +33,13 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
           setTimeout(() => {
             onComplete();
             document.body.style.overflow = '';
-          }, 150); // Snappy exit timeout
+          }, 80);
           return 100;
         }
-        // Snappy organic progress increments
-        const increment = Math.floor(Math.random() * 12) + 6;
+        const increment = Math.floor(Math.random() * 18) + 14;
         return Math.min(prev + increment, 100);
       });
-    }, 20);
+    }, 16);
 
     return () => {
       clearInterval(interval);
@@ -53,7 +52,7 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
       initial={{ y: 0 }}
       exit={{ 
         y: '-100%',
-        transition: { duration: 0.85, ease: [0.76, 0, 0.24, 1] }
+        transition: { duration: 0.45, ease: [0.76, 0, 0.24, 1] }
       }}
       className="fixed inset-0 z-[100] flex flex-col justify-between p-8 md:p-12 bg-[#0F1110] text-[#F4F2EC] select-none overflow-hidden"
     >

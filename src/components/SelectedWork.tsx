@@ -39,8 +39,8 @@ export const SelectedWork: React.FC<{ onSelectProject: (project: Project) => voi
               
               {/* Active Tab */}
               <div className="flex items-center gap-1.5 text-[10px] sm:text-xs text-text-secondary font-mono bg-main-bg/50 px-3 py-1 rounded border border-border-warm/30 -mb-3.5 mt-[-4px] relative z-10 border-b-transparent">
-                <span className="text-[#FF2D20] font-bold text-[8px]">PY</span>
-                <span>whatsapp_bot_mod.py</span>
+                <span className="text-[#3178C6] font-bold text-[8px]">TS</span>
+                <span>amanah_audit_api.ts</span>
               </div>
               
               <div className="text-[10px] font-mono text-text-muted uppercase tracking-widest hidden sm:inline">
