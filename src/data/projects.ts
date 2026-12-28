@@ -6,6 +6,7 @@ export interface Project {
   description: string;
   tech: string[];
   link: string;
+  image?: string;
   challenge: string;
   solution: string;
 }
@@ -62,6 +63,7 @@ export const projects: Project[] = [
       "Backend scoring engine and psychometric analytics dashboard for the Unity RPG 'The Color of Anima: Village Ekatva' (Cat & Coffee Studio), mapping gameplay telemetry to Big Five (O-C-E-A-N) personality profiles.",
     tech: ["ASP.NET Core (.NET 10)", "PostgreSQL", "Redis", "React", "TypeScript", "Vite"],
     link: "https://github.com/xevorine/dashboard-game-the-color-of-anima",
+    image: "screenshots/color-of-anima.png",
     challenge:
       "Handling high-frequency RPG telemetry and psychometric question banks while keeping player saves and analytics dashboards responsive.",
     solution:

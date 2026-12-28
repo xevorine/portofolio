@@ -106,30 +106,46 @@ export const SelectedWork: React.FC<{ onSelectProject: (project: Project) => voi
               </div>
 
               {/* Graphical Part (Right) */}
-              <div className="md:col-span-5 relative h-56 md:h-64 rounded-xl bg-main-bg/50 border border-border-warm overflow-hidden flex flex-col justify-center p-6 select-none shadow-inner">
-                <div className="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-accent-main via-transparent to-transparent pointer-events-none" />
+              <div className="md:col-span-5 relative h-56 md:h-64 rounded-xl bg-main-bg/70 border border-border-warm overflow-hidden flex flex-col justify-between p-5 select-none shadow-inner">
+                <div className="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-accent-fresh via-transparent to-transparent pointer-events-none" />
 
-                <div className="space-y-4 relative z-10 font-ui text-[10px] md:text-xs">
-                  <div className="flex items-start gap-2.5 max-w-[85%]">
-                    <div className="w-5 h-5 rounded-full bg-border-warm flex items-center justify-center text-[8px] text-text-secondary">U1</div>
-                    <div className="bg-soft-panel border border-border-warm px-2.5 py-1.5 rounded-r-lg rounded-bl-lg text-text-secondary">
-                      Hey, check out this links spam!
-                    </div>
+                <div className="relative z-10 flex items-center justify-between border-b border-border-warm/60 pb-2.5">
+                  <div className="flex items-center gap-2">
+                    <span className="w-2 h-2 rounded-full bg-accent-fresh" />
+                    <span className="font-mono text-[10px] text-text-primary font-semibold tracking-wide">AMANAH // SKAI BSI</span>
                   </div>
+                  <span className="font-mono text-[9px] px-2 py-0.5 rounded bg-accent-fresh/15 text-accent-fresh border border-accent-fresh/30">
+                    23 ROLES RBAC
+                  </span>
+                </div>
 
-                  <div className="flex items-start gap-2.5 max-w-[90%] ml-auto flex-row-reverse">
-                    <div className="w-5 h-5 rounded-full bg-accent-main/20 border border-accent-main/50 flex items-center justify-center text-[8px] text-accent-main">Bot</div>
-                    <div className="bg-elevated-panel border border-accent-main/30 px-2.5 py-1.5 rounded-l-lg rounded-br-lg text-text-primary">
-                      <div className="text-accent-main font-semibold mb-0.5 flex items-center gap-1">
-                        ⚠️ Violation Detected
-                      </div>
-                      User U1: Warn 1/3 (Link restriction).
+                <div className="relative z-10 grid grid-cols-5 gap-1.5 my-auto font-mono text-[9px] text-center">
+                  {['AAP', 'KKA', 'CAT', 'LHA', 'DMTL'].map((stage, i) => (
+                    <div
+                      key={stage}
+                      className={`py-2 px-1 rounded border ${
+                        i < 4
+                          ? 'bg-accent-fresh/10 border-accent-fresh/30 text-accent-fresh'
+                          : 'bg-accent-main/15 border-accent-main/40 text-accent-main'
+                      }`}
+                    >
+                      <div className="font-bold">{stage}</div>
+                      <div className="text-[7px] opacity-75 mt-0.5">{i < 4 ? 'DONE' : 'ACTIVE'}</div>
                     </div>
-                  </div>
+                  ))}
+                </div>
 
-                  <div className="flex items-center gap-2 text-text-muted justify-center py-1">
-                    <span className="w-1.5 h-1.5 rounded-full bg-accent-fresh animate-ping" />
-                    <span className="font-mono text-[9px] tracking-wider uppercase">MySQL &gt; violation_log updated</span>
+                <div className="relative z-10 space-y-1.5 font-mono text-[9px] text-text-muted border-t border-border-warm/60 pt-2.5">
+                  <div className="flex justify-between">
+                    <span>API Route Handlers</span>
+                    <span className="text-text-primary">85 endpoints</span>
+                  </div>
+                  <div className="flex justify-between items-center">
+                    <span>Session &amp; Audit Trail</span>
+                    <span className="text-accent-fresh flex items-center gap-1">
+                      <span className="w-1.5 h-1.5 rounded-full bg-accent-fresh animate-pulse" />
+                      HMAC + Log Active
+                    </span>
                   </div>
                 </div>
               </div>
@@ -142,14 +158,25 @@ export const SelectedWork: React.FC<{ onSelectProject: (project: Project) => voi
         <div className="space-y-0">
           {listProjects.map((project, idx) => {
             const getProjectFilename = (id: string) => {
-              if (id === 'website-chatbot') return 'chatbot_widget.tsx';
-              if (id === 'hate-speech-detection') return 'nlp_classifier.py';
-              if (id === 'tournament-manager') return 'tournament_schema.sql';
+              if (id === 'skai-sertifikasi') return 'skai_compliance.ts';
+              if (id === 'srawuna-ticketing') return 'srawuna_checkout.php';
+              if (id === 'color-of-anima') return 'anima_scoring.cs';
+              if (id === 'analisis-saham') return 'stock_wa_bot.py';
+              if (id === 'whatsapp-bot') return 'moderation_flow.json';
               return `${id}.json`;
             };
             const filename = getProjectFilename(project.id);
             const ext = filename.split('.').pop() || 'json';
-            const extColor = ext === 'py' ? 'text-[#FF2D20]' : ext === 'tsx' ? 'text-accent-cool' : 'text-accent-main';
+            const extColor =
+              ext === 'py'
+                ? 'text-[#FF2D20]'
+                : ext === 'ts'
+                  ? 'text-[#3178C6]'
+                  : ext === 'php'
+                    ? 'text-accent-cool'
+                    : ext === 'cs'
+                      ? 'text-accent-fresh'
+                      : 'text-accent-main';
             
             return (
               <AnimatedSection key={project.id} delay={idx * 0.08}>

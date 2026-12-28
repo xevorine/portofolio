@@ -64,6 +64,18 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             {project.title}
           </h3>
 
+          {/* Project Screenshot Preview (if available) */}
+          {project.image && (
+            <div className="rounded-xl overflow-hidden border border-border-warm bg-main-bg/60 shadow-lg">
+              <img
+                src={`${import.meta.env.BASE_URL}${project.image}`}
+                alt={project.title}
+                loading="lazy"
+                className="w-full h-auto max-h-64 object-cover object-top"
+              />
+            </div>
+          )}
+
           {/* Description */}
           <p className="text-sm md:text-base text-text-secondary leading-relaxed font-ui">
             {project.description}

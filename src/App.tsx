@@ -59,11 +59,11 @@ function App() {
         {/* Infinite Text Marquee */}
         <Marquee
           items={[
-            'Develop Web Systems',
-            'Build WhatsApp Automation Bots',
-            'Train CNN Image Classifiers',
-            'Design Relational ERD Databases',
-            'Integrate Gemini AI Layers'
+            'Enterprise Audit Systems',
+            'Next.js & TypeScript',
+            'Laravel & Vue 3',
+            'ASP.NET Core (.NET 10)',
+            'AI & WhatsApp Automation'
           ]}
           speed={30}
         />

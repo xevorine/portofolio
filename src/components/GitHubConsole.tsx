@@ -200,7 +200,7 @@ export const GitHubConsole: React.FC = () => {
                       <div>
                         <span className="text-text-muted">education</span>
                         <span className="text-text-secondary mx-2">=</span>
-                        <span className="text-accent-fresh">"Informatics Student"</span>
+                        <span className="text-accent-fresh">"S1 Informatics Graduate"</span>
                       </div>
                       <div>
                         <span className="text-text-muted">focus</span>
