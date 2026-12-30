@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 
 const navItems = [
+  { name: 'Experience', href: '#experience' },
   { name: 'Work', href: '#work' },
   { name: 'About', href: '#about' },
   { name: 'Tools', href: '#tools' },

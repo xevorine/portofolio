@@ -3,6 +3,7 @@ import { AnimatePresence } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { SelectedWork } from './components/SelectedWork';
+import { Experience } from './components/Experience';
 import { About } from './components/About';
 import { Tools } from './components/Tools';
 import { GitHubConsole } from './components/GitHubConsole';
@@ -70,6 +71,7 @@ function App() {
 
         <GitHubConsole />
 
+        <Experience />
         <SelectedWork onSelectProject={setSelectedProject} />
         <About />
         <Tools />

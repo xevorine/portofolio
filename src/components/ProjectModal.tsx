@@ -64,6 +64,22 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             {project.title}
           </h3>
 
+          {/* Case Study Metadata Strip */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div className="p-3 rounded-xl bg-elevated-panel/40 border border-border-warm/60">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-text-muted mb-0.5">Role</div>
+              <div className="text-xs font-ui text-text-primary font-medium">{project.role}</div>
+            </div>
+            <div className="p-3 rounded-xl bg-elevated-panel/40 border border-border-warm/60">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-text-muted mb-0.5">Client / Context</div>
+              <div className="text-xs font-ui text-text-primary font-medium">{project.client}</div>
+            </div>
+            <div className="p-3 rounded-xl bg-elevated-panel/40 border border-border-warm/60">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-text-muted mb-0.5">Timeline</div>
+              <div className="text-xs font-ui text-text-primary font-medium">{project.timeline}</div>
+            </div>
+          </div>
+
           {/* Project Screenshot Preview (if available) */}
           {project.image && (
             <div className="rounded-xl overflow-hidden border border-border-warm bg-main-bg/60 shadow-lg">

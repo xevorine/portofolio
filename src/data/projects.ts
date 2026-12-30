@@ -3,6 +3,9 @@ export interface Project {
   number: string;
   title: string;
   category: string;
+  role: string;
+  client: string;
+  timeline: string;
   description: string;
   tech: string[];
   link: string;
@@ -17,6 +20,9 @@ export const projects: Project[] = [
     number: "01",
     title: "AMANAH — Audit Management System",
     category: "Enterprise Full-Stack (BSI Pusat)",
+    role: "Full-Stack Developer Intern",
+    client: "Bank Syariah Indonesia (SKAI)",
+    timeline: "Oct – Dec 2026",
     description:
       "Full ground-up revamp of Bank Syariah Indonesia's legacy PHP/Laravel audit system into a unified Next.js & TypeScript platform. Consolidated all 4 SKAI audit groups (previously only 1 group was covered) into one end-to-end system covering AAP, KKA, CAT/KKPT, LHA, DMTL, and 5-phase IVA fraud investigation.",
     tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "MySQL 8"],
@@ -31,6 +37,9 @@ export const projects: Project[] = [
     number: "02",
     title: "SKAI Certification & Manning Monitor",
     category: "Enterprise Analytics (BSI Pusat)",
+    role: "Full-Stack Developer Intern",
+    client: "Bank Syariah Indonesia (SKAI)",
+    timeline: "Aug – Oct 2026",
     description:
       "Unified compliance and workforce manning dashboard for Internal Audit (SKAI) at Bank Syariah Indonesia. Tracks mandatory banking certifications (MR, CBIA, ISO, international) and analyzes vacancy gaps across 5 audit groups (WCA, RDA, ITA, IVA, QMA).",
     tech: ["Next.js 16", "TypeScript", "Drizzle ORM", "Better Auth", "MySQL 8", "Recharts"],
@@ -45,6 +54,9 @@ export const projects: Project[] = [
     number: "03",
     title: "Srawuna — Event Ticketing Platform",
     category: "Full-Stack Web / Laravel + Vue",
+    role: "Full-Stack Developer",
+    client: "Personal Product",
+    timeline: "Jul – Sep 2026",
     description:
       "Modular monolith event management and ticketing platform supporting global roles, contextual event staff, Midtrans Snap payments, hashed QR tickets, real-time check-in, and financial reporting exports.",
     tech: ["Laravel", "Vue 3", "TypeScript", "Inertia.js", "PostgreSQL", "Laravel Reverb"],
@@ -59,6 +71,9 @@ export const projects: Project[] = [
     number: "04",
     title: "The Color of Anima — Game Backend & Dashboard",
     category: "Backend .NET & Game Analytics",
+    role: "Backend & Web Developer",
+    client: "Cat & Coffee Studio",
+    timeline: "Jul – Nov 2026",
     description:
       "Backend scoring engine and psychometric analytics dashboard for the Unity RPG 'The Color of Anima: Village Ekatva' (Cat & Coffee Studio), mapping gameplay telemetry to Big Five (O-C-E-A-N) personality profiles.",
     tech: ["ASP.NET Core (.NET 10)", "PostgreSQL", "Redis", "React", "TypeScript", "Vite"],
@@ -74,6 +89,9 @@ export const projects: Project[] = [
     number: "05",
     title: "StockWABot — AI Stock & Portfolio Assistant",
     category: "AI Automation / Python",
+    role: "Backend & AI Developer",
+    client: "Personal Project",
+    timeline: "Nov 2026",
     description:
       "WhatsApp-integrated Indonesian stock (IDX) assistant that extracts tickers from natural chat, fetches market data and news, generates candlestick charts, and tracks portfolio trades and price alerts.",
     tech: ["Python", "FastAPI", "Google Gemini", "yfinance", "mplfinance", "APScheduler"],
@@ -88,6 +106,9 @@ export const projects: Project[] = [
     number: "06",
     title: "WhatsApp AI Moderation Bot",
     category: "AI Automation / Thesis",
+    role: "System Architect & Developer",
+    client: "Undergraduate Thesis (UMS)",
+    timeline: "Sep 2025 – Feb 2026",
     description:
       "AI-powered WhatsApp group moderation system that detects Indonesian toxic and slang messages using a hybrid database + Gemini filter, issues 3-tier progressive warnings, and auto-kicks repeat offenders.",
     tech: ["n8n", "WAHA", "Google Gemini", "MySQL", "Docker"],

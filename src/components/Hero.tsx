@@ -130,7 +130,7 @@ export const Hero: React.FC<{ onSelectProject: (project: Project) => void }> = (
             }}
             className="text-base md:text-lg text-text-secondary leading-relaxed max-w-xl mb-10 font-ui"
           >
-            I’m an Informatics student who builds real-world projects — from WhatsApp moderation bots and cashier systems to machine learning experiments and database design.
+            Informatics graduate &amp; Software Engineer building enterprise audit systems, full-stack web platforms, and AI-powered automation workflows.
           </p>
 
           {/* Buttons */}
@@ -148,6 +148,16 @@ export const Hero: React.FC<{ onSelectProject: (project: Project) => void }> = (
                 className="px-6 py-3 rounded-full bg-accent-main text-main-bg font-medium text-sm transition-all duration-300 hover:bg-accent-soft hover:shadow-lg hover:shadow-accent-main/10"
               >
                 Explore Work
+              </a>
+            </Magnetic>
+            <Magnetic>
+              <a
+                href={`${import.meta.env.BASE_URL}CV_Bivan_Pramudyto_2026.pdf`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-6 py-3 rounded-full border border-accent-main/40 bg-accent-main/10 hover:bg-accent-main/20 text-accent-main font-medium text-sm transition-all duration-300"
+              >
+                View CV
               </a>
             </Magnetic>
             <Magnetic>
