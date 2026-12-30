@@ -18,13 +18,13 @@ export const projects: Project[] = [
     title: "AMANAH — Audit Management System",
     category: "Enterprise Full-Stack (BSI Pusat)",
     description:
-      "Integrated internal audit, quality assurance, and anti-fraud investigation system built during MagangHub at Bank Syariah Indonesia (SKAI). Covers annual planning (AAP), field workpapers (KKA), findings (CAT/KKPT), LHA exports, follow-up (DMTL), and 5-phase investigation (IVA).",
+      "Full ground-up revamp of Bank Syariah Indonesia's legacy PHP/Laravel audit system into a unified Next.js & TypeScript platform. Consolidated all 4 SKAI audit groups (previously only 1 group was covered) into one end-to-end system covering AAP, KKA, CAT/KKPT, LHA, DMTL, and 5-phase IVA fraud investigation.",
     tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "MySQL 8"],
     link: "https://github.com/xevorine",
     challenge:
-      "Managing complex multi-stage audit workflows with strict banking governance, 23 distinct user roles, and full auditability across 85 API route handlers.",
+      "Replacing a fragmented legacy system that only served 1 of 4 audit groups, while unifying complex multi-stage audit workflows, 23 user roles, and 85 API route handlers.",
     solution:
-      "Built a full-stack Next.js App Router architecture backed by MySQL 8 connection pooling, HMAC session authentication, granular 23-role RBAC guards, automated audit_trail_log tracking, and an integrated AI Copilot."
+      "Rebuilt the platform from scratch using Next.js App Router, MySQL 8 connection pooling, HMAC session authentication, 23-role RBAC guards, automated audit_trail_log tracking, and an integrated AI Copilot."
   },
   {
     id: "skai-sertifikasi",
